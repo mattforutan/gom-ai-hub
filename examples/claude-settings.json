@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/path/to/gom-ai-hub/.venv/bin/gomhub hook --root /path/to/gom || true",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}
